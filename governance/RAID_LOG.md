@@ -17,7 +17,7 @@
 | D-01 | Dependency | Next release needs a published Lead contract. | Lead (Jay) | Medium | — | Open | 2026-10-10 | product roadmap |
 | D-02 | Dependency | Paid Sentry and linked database apply stay on holds. | Jay | Medium | Lift only on Jay GO. | Open (hold) | 2026-10-10 | roadmap.md Holds |
 | D-03 | Dependency | `commissions_disburse` stays fail-closed. | Jay | High | No change without a design + Jay GO. | Open (hold) | 2026-10-10 | roadmap.md Holds |
-| D-04 | Dependency | Governance repo creation in HealthTrixssLLC needs an org admin. | Jay | Medium | Jay creates empty private repo; seed is staged. | Open | 2026-10-10 | GitHub 403, 2026-10-10 |
+| D-04 | Dependency | Governance repo hosting (HealthTrixssLLC creation returned 403; org base permission is read). | Jay | Medium | Resolved: hosted at JayAllanBaker/RealestateOS-Governance (D-012). | Closed | 2026-10-10 | GitHub 403, 2026-10-10 |
 
 ## Imported dependencies (balamsass/RelestateOS `docs/governance/` at `main` `8d22dfc` (PR #70))
 

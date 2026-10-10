@@ -8,7 +8,7 @@
 - Platform about 100% done-for-now. `main` at `8d22dfc` (PR #70).
 - Live checks pass: Fly MCP host; Vercel production.
 - T6 custom domain deferred.
-- Governance repo seed prepared (HealthTrixssLLC, private, Jay-only). Creation pending org admin.
+- Governance repo live: JayAllanBaker/RealestateOS-Governance (private, Jay only). HealthTrixssLLC was not used (403; org base permission is read).
 - No pointer PR into the product repo (D-011).
 
 ## Imported progress record (balamsass/RelestateOS `docs/governance/` at `main` `8d22dfc` (PR #70))

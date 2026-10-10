@@ -6,7 +6,7 @@ The platform is done-for-now. No release is active. The path to the next release
 
 | # | Gate | Owner | Status | Date |
 |---|---|---|---|---|
-| 1 | Governance repo live and private (Jay only) | Jay | Pending org-admin repo creation | 2026-10-10 |
+| 1 | Governance repo live and private (Jay only) | Jay | Done — JayAllanBaker/RealestateOS-Governance | 2026-10-10 |
 | 2 | Decide whether to resume T6 custom domain | Jay / Heather | Deferred | TBD |
 | 3 | Lead publishes a contract for the next slice (R4, R7, R9b, or R10) | Lead (Jay) | Not started | TBD |
 | 4 | Plan agent writes design + implement plan | REOS Plan | Not started | TBD |

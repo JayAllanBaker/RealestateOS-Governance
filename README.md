@@ -2,6 +2,8 @@
 
 Private project-management repository for **RealestateOS** (Real Estate OS), Heather's real estate product. Sponsor: Jay Baker, Health Trixss, Inc. (HTI).
 
+Repo: https://github.com/JayAllanBaker/RealestateOS-Governance (private; Jay Baker only).
+
 CRM opportunity: **none found** on 2026-10-10 (searched "Realestate", "RealEstate", "Real Estate", "REOS"). TBD.
 
 ## Purpose
